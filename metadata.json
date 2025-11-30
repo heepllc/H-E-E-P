@@ -1,0 +1,5 @@
+{
+  "name": "H-E-E-P Necklace AI Studio",
+  "description": "An application to edit images using text prompts with the Gemini 2.5 Flash Image model.",
+  "requestFramePermissions": []
+}
